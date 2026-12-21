@@ -8,7 +8,8 @@ int main() {
         printf("\n===== CALCULATRICE =====\n");
         printf("1. Addition (+)\n");
         printf("2. Soustraction (-)\n");
-        printf("3. Quitter\n");
+        printf("3.Multiplication (*)\n");
+        printf("4. Quitter\n");
 
         printf("Donner votre choix: ");
         scanf("%d", &choix);
@@ -32,10 +33,17 @@ int main() {
                     resultat = a - b;
                     printf("Resultat = %.2f\n", resultat);
                     break;
+                case 3:
+                    resultat = a * b;
+                    printf("Resultat = %.2f\n", resultat);
+                    break;
+
+                
+
             }
         }
 
-        else if(choix == 3) {
+        else if(choix == 4) {
             printf("Fin du programme\n");
         }
 
@@ -43,7 +51,7 @@ int main() {
             printf("Choix invalide\n");
         }
 
-    } while(choix != 3);
+    } while(choix != 4);
 
     return 0;
 }
